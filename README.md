@@ -194,30 +194,8 @@ pipe token-usage
 
 ---
 
-<div align="center">
-
-# Get 🔥Firestarter Role
-
-</div>
 
 
-### [Join the Pipe Dc](https://discord.gg/fhVwSe8j)
-
-## Role Requirement👇
-
-<img width="1705" height="497" alt="image" src="https://github.com/user-attachments/assets/629ba008-99e5-4e46-8c79-e9febc8c06e1" />
-
-### Upload Your File from: [Upload a File](https://github.com/Mayankgg01/Pipe-Firestarter-Storage-Node?tab=readme-ov-file#upload-a-file)
-
-### Get public link of your upload files from: [Create Public Link](https://github.com/Mayankgg01/Pipe-Firestarter-Storage-Node?tab=readme-ov-file#create-public-link)
-
-Done✔️
-
----
-
-<pre>
-
-👉 Join TG for more Updates: https://telegram.me/cryptogg
 
 If U have any issue then open a issue on this repo or Dm me on TG~
 
